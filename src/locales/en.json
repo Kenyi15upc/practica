@@ -1,0 +1,46 @@
+{
+  "option": {
+    "home": "Home",
+    "about": "About",
+    "health-checks": "Health Checks"
+  },
+  "authoring-phrase": {
+    "intro": "Made with",
+    "use": "using",
+    "author": "by {brand} Developer Team"
+  },
+  "about": {
+    "title": "About Us",
+    "content": "TechnoGym is a leading company in fitness and wellness technology."
+  },
+  "home": {
+    "title": "Welcome to TechnoGym TechnoRun Analytics",
+    "content": "This platform provides analytical insights into the performance and health of the TechnoGym Run treadmills.",
+    "average-performance-title": "Average Performance (Active Treadmills)",
+    "volts": "Average Volts",
+    "watts": "Average Watts",
+    "hp": "Average Horse Power",
+    "loading-data": "Loading average performance data..."
+  },
+  "page-not-found": {
+    "title": "Page Not Found",
+    "content": "The path {unavailable-route} is not available.",
+    "go-home": "Go Home"
+  },
+  "health-checks": {
+    "title": "Treadmill Health Check Records",
+    "record-id": "Record Id",
+    "treadmill-id": "Treadmill Id",
+    "serial-number": "Serial Number",
+    "center-name": "Center Name",
+    "date": "Date",
+    "time": "Time",
+    "volts": "Volts",
+    "watts": "Watts",
+    "hp": "HP",
+    "center-name-filter": "Filter by Center Name"
+  },
+  "errors": {
+    "occurred": "Errors occurred"
+  }
+}

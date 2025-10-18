@@ -1,0 +1,135 @@
+{
+  "centers": [
+    {
+      "id": 1,
+      "name": "Los Angeles"
+    },
+    {
+      "id": 2,
+      "name": "New York"
+    },
+    {
+      "id": 3,
+      "name": "Sidney"
+    },
+    {
+      "id": 4,
+      "name": "Montreal"
+    },
+    {
+      "id": 5,
+      "name": "Paris"
+    },
+    {
+      "id": 6,
+      "name": "Madrid"
+    }
+  ],
+  "treadmills": [
+    {
+      "id": 101,
+      "serialNumber": "TG-RUN-LA-01",
+      "centerId": 1
+    },
+    {
+      "id": 102,
+      "serialNumber": "TG-RUN-LA-02",
+      "centerId": 1
+    },
+    {
+      "id": 201,
+      "serialNumber": "TG-RUN-NY-01",
+      "centerId": 2
+    },
+    {
+      "id": 202,
+      "serialNumber": "TG-RUN-NY-02",
+      "centerId": 2
+    },
+    {
+      "id": 301,
+      "serialNumber": "TG-RUN-SD-01",
+      "centerId": 3
+    }
+  ],
+  "health-checks": [
+    {
+      "id": 1,
+      "treadmillId": 101,
+      "year": 2025,
+      "month": 10,
+      "day": 17,
+      "hour": 10,
+      "minutes": 30,
+      "seconds": 0,
+      "volts": 220.5,
+      "watts": 1500.2,
+      "hp": 2.5
+    },
+    {
+      "id": 2,
+      "treadmillId": 102,
+      "year": 2025,
+      "month": 10,
+      "day": 17,
+      "hour": 10,
+      "minutes": 30,
+      "seconds": 20,
+      "volts": 0,
+      "watts": 0,
+      "hp": 0
+    },
+    {
+      "id": 3,
+      "treadmillId": 201,
+      "year": 2025,
+      "month": 10,
+      "day": 17,
+      "hour": 10,
+      "minutes": 30,
+      "seconds": 40,
+      "volts": 218.9,
+      "watts": 1650.1,
+      "hp": 3.1
+    },
+    {
+      "id": 4,
+      "treadmillId": 202,
+      "year": 2025,
+      "month": 10,
+      "day": 17,
+      "hour": 10,
+      "minutes": 31,
+      "seconds": 0,
+      "volts": 221.0,
+      "watts": 1490.5,
+      "hp": 2.4
+    },
+    {
+      "id": 5,
+      "treadmillId": 101,
+      "year": 2025,
+      "month": 10,
+      "day": 17,
+      "hour": 10,
+      "minutes": 31,
+      "seconds": 20,
+      "volts": 220.1,
+      "watts": 1550.8,
+      "hp": 2.7
+    },
+    {
+      "id": 6,
+      "treadmillId": 301,
+      "year": 2025,
+      "month": 10,
+      "day": 17,
+      "hour": 10,
+      "minutes": 31,
+      "seconds": 40,
+      "volts": 0,
+      "watts": 0,
+      "hp": 0
+    }
+  ]
+}

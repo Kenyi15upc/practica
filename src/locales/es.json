@@ -1,0 +1,46 @@
+{
+  "option": {
+    "home": "Inicio",
+    "about": "Acerca de",
+    "health-checks": "Chequeos de Salud"
+  },
+  "authoring-phrase": {
+    "intro": "Hecho con",
+    "use": "utilizando",
+    "author": "por el Equipo de Desarrollo de {brand}"
+  },
+  "about": {
+    "title": "Acerca de Nosotros",
+    "content": "TechnoGym es una empresa líder en tecnología de fitness y bienestar."
+  },
+  "home": {
+    "title": "Bienvenido a TechnoGym TechnoRun Analytics",
+    "content": "Esta plataforma proporciona información analítica sobre el rendimiento y la salud de las caminadoras TechnoGym Run.",
+    "average-performance-title": "Rendimiento Promedio (Caminadoras Activas)",
+    "volts": "Voltios Promedio",
+    "watts": "Vatios Promedio",
+    "hp": "Caballos de Fuerza Promedio",
+    "loading-data": "Cargando datos de rendimiento promedio..."
+  },
+  "page-not-found": {
+    "title": "Página no encontrada",
+    "content": "La ruta {unavailable-route} no está disponible.",
+    "go-home": "Ir al Inicio"
+  },
+  "health-checks": {
+    "title": "Registros de Chequeo de Salud de Caminadoras",
+    "record-id": "Id de Registro",
+    "treadmill-id": "Id de Caminadora",
+    "serial-number": "Número de Serie",
+    "center-name": "Nombre del Centro",
+    "date": "Fecha",
+    "time": "Hora",
+    "volts": "Voltios",
+    "watts": "Vatios",
+    "hp": "HP",
+    "center-name-filter": "Filtrar por Nombre del Centro"
+  },
+  "errors": {
+    "occurred": "Ocurrieron errores"
+  }
+}
